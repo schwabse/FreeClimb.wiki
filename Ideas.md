@@ -10,6 +10,7 @@
 ** Prevention of vandalism by CAPTCHAs
 * Select Area and Topo to be Posted using open Street Map (Koordiante)
 * Image as Background super imposed vector graphics 
+* Offline Mode: Topos of a specified area can be downloaded in advance.
 
 # Roadmap
 ## MS1 
