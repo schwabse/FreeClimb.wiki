@@ -18,6 +18,8 @@ https://www.vertical-life.info/
 ### 1.1
 * Android App 
 * Get Topo Manipulator to run (images superimposed )
+* User management / Authentication
+* Database 
 
 ### 1.2
 
@@ -33,4 +35,7 @@ https://www.vertical-life.info/
 
 # Aux Projects
 ## Website
-## 
+## Documentation
+## Tools
+* IDE
+* Setups 
