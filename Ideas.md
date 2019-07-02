@@ -1,9 +1,8 @@
 # Sources 
-https://wiki.openstreetmap.org/wiki/Climbing
-https://wiki.openstreetmap.org/wiki/Climb_The_World
-https://www.mountainproject.com/
-https://www.vertical-life.info/
-
+* https://wiki.openstreetmap.org/wiki/Climbing
+* https://wiki.openstreetmap.org/wiki/Climb_The_World
+* https://www.mountainproject.com/
+* https://www.vertical-life.info/
 
 # Requirements
 * Registration only needed for contributors
