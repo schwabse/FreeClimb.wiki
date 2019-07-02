@@ -1,3 +1,6 @@
+# Goal
+Becoming the ultimate open source climbing app. 
+
 # Sources 
 * https://wiki.openstreetmap.org/wiki/Climbing
 * https://wiki.openstreetmap.org/wiki/Climb_The_World
@@ -24,8 +27,9 @@
 ### 1.2
 
 ## MS2
-* Find Sponsorship
+* Find Maintanance Sponsorship
 ** Servers will cost money, should be dependent on donations
+
 ## MS3
 *
 
