@@ -15,7 +15,22 @@ https://www.vertical-life.info/
 # Roadmap
 ## MS1 
 
+### 1.1
+* Android App 
+* Get Topo Manipulator to run (images superimposed )
+
+### 1.2
+
+## MS2
+* Find Sponsorship
+
 ## MS3
+*
+
+## MS4
 * AR Features 
 **
 
+# Aux Projects
+## Website
+## 
