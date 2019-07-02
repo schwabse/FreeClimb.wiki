@@ -24,7 +24,7 @@
 
 ## MS2
 * Find Sponsorship
-
+** Servers will cost money, should be dependent on donations
 ## MS3
 *
 
