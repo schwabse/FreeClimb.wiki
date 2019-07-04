@@ -20,6 +20,8 @@ Becoming the ultimate open source climbing app.
 
 ### 1.1
 * Android App 
+* Get Database to run
+* Get Map Selector to run
 * Get Topo Manipulator to run (images superimposed )
 * User management / Authentication
 * Database 
@@ -36,6 +38,10 @@ Becoming the ultimate open source climbing app.
 ## MS4
 * AR Features 
 **
+
+## ms 5
+AI features
+What does thus climber like?
 
 # Aux Projects
 ## Website
